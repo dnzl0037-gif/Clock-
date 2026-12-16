@@ -1,0 +1,6 @@
+{
+  "name": "Simply Clock",
+  "description": "A minimalist analog and digital clock with world time, stopwatch, and timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
